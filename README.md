@@ -47,10 +47,6 @@ Saya seorang calon software engineer yang tertarik mengubah ide menjadi aplikasi
 
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=WebRifall&theme=tokyonight&hide_border=true&border_radius=10&date_format=j%20M%5B%20Y%5D" alt="GitHub streak" />
 
-  <img src="https://github-profile-trophy.vercel.app/?username=WebRifall&theme=tokyonight&no-frame=true&no-bg=true&margin-w=8&margin-h=8&row=1&column=7" alt="GitHub trophies" />
-
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=WebRifall&theme=tokyo-night&hide_border=true&area=true&custom_title=Aktivitas%20Kontribusi%20GitHub" alt="GitHub activity graph" />
-
 </div>
 
 ## 🔗 Hubungi Saya
