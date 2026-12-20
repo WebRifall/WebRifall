@@ -43,8 +43,7 @@ Saya seorang calon software engineer yang tertarik mengubah ide menjadi aplikasi
 <div align="center">
 
   <img width="49%" src="https://github-readme-stats.vercel.app/api?username=WebRifall&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&rank_icon=github&show=reviews,discussions_started,discussions_answered,prs_merged,prs_merged_percentage" alt="GitHub statistics" />
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=WebRifall&layout=compact&theme=tokyonight&hide_border=true&langs_count=8&size_weight=0.5&count_weight=0.5&card_width=400" alt="Top languages" />
-
+  
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=WebRifall&theme=tokyonight&hide_border=true&border_radius=10&date_format=j%20M%5B%20Y%5D" alt="GitHub streak" />
 
 </div>
