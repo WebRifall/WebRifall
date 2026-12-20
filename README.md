@@ -1,16 +1,62 @@
-## selamat datang di porfile fal👋
+<div align="center">
 
-<!--
-**WebRifall/WebRifall** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&pause=1000&color=38BDF8&center=true&vCenter=true&width=700&lines=Halo%2C+saya+M.+Rifal+P.A.;Junior+Web+Developer+%F0%9F%9A%80;Aspiring+Software+Engineer+%F0%9F%92%BB" alt="Typing introduction" />
 
-Here are some ideas to get you started:
+  <p>
+    <strong>Junior Web Developer</strong> dari Pandeglang, Banten 🇮🇩
+    <br />
+    Membuat proyek web nyata sambil terus belajar dan berkembang.
+  </p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+  [![GitHub followers](https://img.shields.io/github/followers/WebRifall?style=for-the-badge&logo=github&color=38bdf8&labelColor=0f172a)](https://github.com/WebRifall)
+  [![Profile views](https://komarev.com/ghpvc/?username=WebRifall&style=for-the-badge&color=38bdf8&label=PROFILE+VIEWS)](https://github.com/WebRifall)
+
+</div>
+
+## 👋 Tentang Saya
+
+Saya seorang calon software engineer yang tertarik mengubah ide menjadi aplikasi web yang berguna, rapi, dan mudah digunakan.
+
+- 🌱 Sedang mengembangkan kemampuan **HTML, CSS, dan JavaScript**
+- 🛠️ Terbiasa membuat antarmuka web responsif dan interaktif
+- 🎯 Fokus: menulis kode yang lebih bersih dan memahami konsep pengembangan web
+- 🤝 Terbuka untuk kolaborasi dan proyek pembelajaran
+
+## 🧰 Teknologi
+
+<div align="center">
+
+  <img src="https://skillicons.dev/icons?i=html,css,javascript,git,github,vscode&theme=dark" alt="HTML, CSS, JavaScript, Git, GitHub, and VS Code" />
+
+</div>
+
+## 🚀 Proyek
+
+| Proyek | Deskripsi | Teknologi |
+| --- | --- | --- |
+| [M.-RIFAL-P.A](https://github.com/WebRifall/M.-RIFAL-P.A) | Profil dan materi latihan pengembangan web. | HTML, CSS |
+| [my-1-](https://github.com/WebRifall/my-1-) | Eksperimen dan latihan proyek web. | — |
+| [WebRifall](https://github.com/WebRifall/WebRifall) | Repository profil GitHub saya. | Markdown |
+
+## 📊 Statistik GitHub
+
+<div align="center">
+
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=WebRifall&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" alt="GitHub statistics" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=WebRifall&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
+
+</div>
+
+## 🔗 Hubungi Saya
+
+<div align="center">
+
+  [![GitHub](https://img.shields.io/badge/GitHub-WebRifall-0f172a?style=for-the-badge&logo=github)](https://github.com/WebRifall)
+
+</div>
+
+---
+
+<div align="center">
+  <sub>Terima kasih sudah berkunjung — mari belajar dan berkembang bersama! ✨</sub>
+</div>
